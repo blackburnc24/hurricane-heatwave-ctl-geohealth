@@ -1,0 +1,11 @@
+# Restricted Crisis Text Line (CTL) data and any data files must never be committed
+*.csv
+*.rds
+*.RData
+*.rda
+*.parquet
+*.xlsx
+output_*/
+.Rhistory
+.Rproj.user/
+.DS_Store
